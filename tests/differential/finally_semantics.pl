@@ -4,7 +4,7 @@
 #   perl tests/differential/finally_semantics.pl [path-to-nu]   (default ./target/debug/nu)
 #
 # It enumerates try/catch/finally programs (every exit kind pending: value, return, throw,
-# break, continue, exit; nested trys in the body and finally; catch inside vs outside; with and
+# break, continue, exit; nested try blocks in the body and finally; catch inside vs outside; with and
 # without an enclosing loop) and checks each against a reference model that encodes the
 # abrupt-completion rules of JLS 14.20.2 / Python. Every leaf prints a unique marker, so each
 # program is compared on both its ordered side-effect trace and its final outcome
